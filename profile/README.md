@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/syntivenlabs/.github/main/profile/syntiven-labs.png" width="800" alt="Syntiven Labs">
+  <img src="https://raw.githubusercontent.com/syntivenlabs/.github/main/profile/Concept-03.png" width="800" alt="Syntiven Labs">
 </p>
 
 <p align="center"><strong>Intelligence, Engineered.</strong></p>
