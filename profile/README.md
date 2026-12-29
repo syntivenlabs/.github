@@ -4,6 +4,28 @@
 
 <p align="center"><strong>Intelligence, Engineered.</strong></p>
 
+<p align="center">
+  <a href="https://syntiven-labs.vercel.app">
+    <strong>Website</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://syntiven-labs.vercel.app/services">
+    <strong>Services</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://syntiven-labs.vercel.app/portfolio">
+    <strong>Portfolio</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/company/syntivenlabs/">
+    <strong>LinkedIn</strong>
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://syntiven-labs.vercel.app/contact">
+    <strong>Contact</strong>
+  </a>
+</p>
+
 ## About Syntiven Labs
 
 Syntiven Labs is a remote software studio based in Pakistan. We build custom software for clients and develop our own tools for developers and teams.
